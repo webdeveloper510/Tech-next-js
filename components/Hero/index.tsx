@@ -1,3 +1,4 @@
+"use client";
 import Link from "next/link";
 import heroImg from '../../public/images/hero/Hero-banner.png'
 import Image from 'next/image'
@@ -66,10 +67,10 @@ const Hero = () => {
   <div className="-mx-4 flex flex-wrap">
     <div className="w-full md:w-1/2 px-4">
       <div className="wow fadeInUp mx-auto max-w-[800px] text-left" data-wow-delay=".2s">
-        <h1 className="banner-title mb-5 text-3xl font-bold leading-tight text-black dark:text-white sm:text-4xl sm:leading-tight md:text-7xl md:leading-tight">
+        <h1 className="banner-title mb-5 text-3xl font-bold leading-tight dark:text-white sm:text-4xl sm:leading-tight md:text-7xl md:leading-tight">
           Get Skills From <br></br> Our Top Quizes
         </h1>
-        <p className="dark:text-body-color-dark mb-12 text-base !leading-relaxed text-body-color sm:text-lg md:text-xl">
+        <p className="mb-10 hero-content-text text-base !leading-relaxed text-body-color sm:text-lg md:text-xl">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
         </p>
         <div className="-mx-4 flex justify-between number-divs">
@@ -94,6 +95,7 @@ const Hero = () => {
     </div>
   </div>
 </div>
+
       </section>
     </>
   );
